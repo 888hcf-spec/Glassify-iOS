@@ -22,7 +22,7 @@ struct SettingsView: View {
                         .foregroundStyle(.secondary)
                 }
 
-                Section("配置备份") {
+                Section {
                     Button {
                         exportBackup()
                     } label: {
@@ -33,6 +33,8 @@ struct SettingsView: View {
                     } label: {
                         Label("导入配置备份", systemImage: "square.and.arrow.down")
                     }
+                } header: {
+                    Text("配置备份")
                 } footer: {
                     Text("备份包含每个应用的玻璃参数与适配启用状态，不包含任何账号或隐私数据。")
                 }
